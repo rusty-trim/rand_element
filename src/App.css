@@ -1,0 +1,127 @@
+:root {
+  --card: #343434;
+  --input-container: #191919;
+  --diatomic-nonmetal: #32cd32;
+  --polyatomic-nonmetal: #228b22;
+  --noble-gas: #87ceeb;
+  --alkali-metal: #ff6666;
+  --alkaline-earth-metal: #ffde59;
+  --metalloid: #40e0d0;
+  --post-transition-metal: #c0c0c0;
+  --transition-metal: #ffd700;
+  --lanthanide: #ffb6c1;
+  --actinide: #ff8c00;
+  --unknown: #ffffff;
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+}
+
+.element__card {
+  border-radius: 1em;
+  background-color: var(--card);
+
+  width: 128px;
+  height: 128px;
+  overflow: hidden;
+  padding: 10px;
+}
+
+.element {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.element__atomic-mass {
+  text-decoration: underline;
+}
+
+.element__header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.element__content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  justify-content: center;
+}
+
+.element__symbol {
+  font-size: xxx-large;
+}
+
+.element--category-diatomic-nonmetal {
+  color: var(--diatomic-nonmetal);
+}
+
+.element--category-polyatomic-nonmetal {
+  color: var(--polyatomic-nonmetal);
+}
+
+.element--category-noble-gas {
+  color: var(--noble-gas);
+}
+
+.element--category-alkali-metal {
+  color: var(--alkali-metal);
+}
+
+.element--category-alkaline-earth-metal {
+  color: var(--alkaline-earth-metal);
+}
+
+.element--category-metalloid {
+  color: var(--metalloid);
+}
+
+.element--category-post-transition-metal {
+  color: var(--post-transition-metal);
+}
+
+.element--category-transition-metal {
+  color: var(--transition-metal);
+}
+
+.element--category-lanthanide {
+  color: var(--lanthanide);
+}
+
+.element--category-actinide {
+  color: var(--actinide);
+}
+
+.element--category-unknown {
+  color: var(--unknown);
+}
+
+.card {
+  padding: 2em;
+}
+
+.input-container {
+  padding: 2em;
+  background-color: var(--input-container);
+  border-radius: 0.5em;
+}
+
+.input-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 2em;
+}
